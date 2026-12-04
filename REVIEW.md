@@ -1,3 +1,3 @@
 # One-Star Review, Written by the Cat
 
-One star. My human stole my sunbeam for his 'office', turned my bed into a keyboard, and still charges me rent in cuddles.
+One star. The human's 'office' is my sunbeam, his keyboard is my bed, and he still expects me to pay rent in cuddles.
